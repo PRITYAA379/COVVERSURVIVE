@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Become a Digital Asset Manager — ₹87</title>
+  <meta name="description" content="Monthly subscription to learn to become a Digital Asset Manager. 6 months access, weekly ready-to-sell product ideas, free ₹330 guide.">
+  <style>
+    /* Reset & layout */
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#cbd5e1;
+      --accent:#d4af37; /* classy gold */
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+      --maxw:1100px;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background:linear-gradient(180deg,#081019 0%, #0f1724 100%);
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+      margin:0 auto;
+    }
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:stretch;
+    }
+    @media (max-width:960px){ .hero{ grid-template-columns: 1fr; } }
+
+    .hero-left{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    .title{
+      font-size:28px;
+      line-height:1.06;
+      margin:0;
+      color:#fff;
+      letter-spacing: -0.02em;
+    }
+    .subtitle{
+      color:var(--muted);
+      margin-top:4px;
+      font-size:15px;
+    }
+
+    .cover-wrapper{
+      width:100%;
+      border-radius:10px;
+      overflow:hidden;
+      margin-top:12px;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .cover{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      display:block;
+      background:linear-gradient(90deg,#0b1220,#0f1724);
+    }
+
+    /* price card column */
+    .hero-right{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+    .price-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:20px;
+      border:1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 12px 34px rgba(0,0,0,0.45);
+      text-align:center;
+    }
+    .tag{
+      display:inline-block;
+      background:var(--glass);
+      color:var(--muted);
+      padding:6px 10px;
+      font-size:13px;
+      border-radius:999px;
+      margin-bottom:10px;
+    }
+    .big-price{
+      font-size:44px;
+      font-weight:700;
+      color:var(--accent);
+      margin:6px 0 2px;
+      letter-spacing: -0.01em;
+    }
+    .price-note{ color:var(--muted); font-size:14px; margin-bottom:12px; }
+
+    .cta-row{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn{
+      padding:12px 16px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      min-width:140px;
+      text-align:center;
+      display:inline-block;
+      border:1px solid rgba(255,255,255,0.04);
+      background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      color:#e8f1ff;
+      transition:all .18s ease;
+      cursor:pointer;
+    }
+    .btn:hover{ transform:translateY(-4px); box-shadow:0 8px 22px rgba(2,6,23,0.6) }
+    .btn-primary{
+      background: linear-gradient(90deg,#0b1220,#0b1220);
+      border:1px solid rgba(212,175,55,0.9);
+      color:var(--accent);
+      box-shadow: 0 6px 18px rgba(212,175,55,0.06);
+    }
+    .btn-outline{
+      background:transparent;
+      color:var(--muted);
+      border:1px dashed rgba(255,255,255,0.06);
+    }
+
+    /* features and tiers */
+    .features{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:6px;
+    }
+    .chip{
+      background:var(--glass-2);
+      padding:8px 10px;
+      border-radius:10px;
+      font-size:13px;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    .tiers{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:12px;
+      margin-top:18px;
+    }
+    @media (max-width:760px){ .tiers{ grid-template-columns:1fr; } }
+
+    .tier{
+      background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+      padding:14px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.03);
+      text-align:center;
+    }
+    .tier h4{ margin:0; color:#fff; font-size:16px; }
+    .tier .price{ font-size:20px; font-weight:700; color:var(--accent); margin-top:8px; }
+    .tier p{ color:var(--muted); font-size:13px; margin:8px 0 12px; }
+
+    /* video & details area */
+    .video-row{
+      display:flex;
+      gap:18px;
+      margin-top:18px;
+      align-items:flex-start;
+      flex-wrap:wrap;
+    }
+    .video{
+      flex:1 1 420px;
+      border-radius:12px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.03);
+      background:#000;
+      min-height:220px;
+    }
+    .video iframe{ width:100%; height:100%; min-height:220px; display:block; border:0; }
+
+    .details{
+      flex:1 1 320px;
+      padding:14px;
+      border-radius:12px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.008));
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .details h3{ margin-top:0; color:#fff; font-size:18px; }
+    .details ul{ margin:8px 0 0 18px; color:var(--muted); }
+    .details li{ margin:8px 0; }
+
+    /* fine print area */
+    .fine{
+      margin-top:18px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.008));
+      padding:14px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.02);
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.45;
+      max-height:380px;
+      overflow:auto;
+    }
+
+    .footer{
+      margin-top:20px;
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .contact-quick a{ color:var(--muted); text-decoration:none; margin-right:10px; border-radius:8px; padding:8px; display:inline-block; }
+    .contact-quick a:hover{ color:var(--accent) }
+
+    /* small helpers */
+    .muted{ color:var(--muted) }
+    .center{ text-align:center }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <!-- LEFT: Info + cover -->
+      <div class="hero-left">
+        <div>
+          <h1 class="title">Become a <span style="color:var(--accent)">Digital Asset Manager</span></h1>
+          <p class="subtitle">6 months access · Weekly ready-to-sell ideas · Free ₹330 actionable marketing guide</p>
+        </div>
+
+        <!-- cover / LinkedIn banner (replace src with your classy image path) -->
+        <div class="cover-wrapper">
+          <!-- Replace ./images/cover-classy.png with your generated image path or public URL -->
+          <img class="cover" src="images/cover-classy.png" alt="Become a Digital Asset Manager — ₹87 cover (replace path)">
+        </div>
+
+        <!-- features -->
+        <div>
+          <div class="features">
+            <span class="chip">Weekly 3 ready-to-sell ideas</span>
+            <span class="chip">Step-by-step posting templates</span>
+            <span class="chip">Free ₹330 guide</span>
+            <span class="chip">30-min strategy (Pro tier)</span>
+          </div>
+        </div>
+
+        <!-- video + details -->
+        <div class="video-row">
+          <div class="video" aria-hidden="false">
+            <!-- YouTube embed - your requested vid -->
+            <iframe src="https://www.youtube.com/embed/50FaPA5-R3A" title="Latest video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+
+          <div class="details">
+            <h3>What you get</h3>
+            <ul>
+              <li>Weekly 3 market-tested product ideas, ready for listing</li>
+              <li>Product post templates & sales copy snippets</li>
+              <li>Actionable growth hacks from a ₹330 guide — free</li>
+              <li>Private WhatsApp group invites & community support</li>
+            </ul>
+
+            <div style="margin-top:12px;">
+              <a class="btn btn-primary" href="https://prityaa379.gumroad.com/l/npjvdt" target="_blank" rel="noopener">Subscribe on Gumroad — ₹87</a>
+              <a class="btn btn-outline" href="#fineprint">Fine Print (Marathi)</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- fine print (Marathi) collapsible -->
+        <div id="fineprint" class="fine" role="region" aria-label="Marathi fine print">
+          <strong style="color:#fff; display:block; margin-bottom:8px;">Fine Print — मराठीत</strong>
+
+          <p>
+            हा एक मासिक सब्सक्रिप्शन प्लॅन आहे ज्यात तुम्हाला डिजिटल प्रॉडक्ट सेलर बनवण्याची व्यवस्था दिली जाते. फक्त ₹87 ची एक वेळची खरेदी करून
+            तुम्ही ६ महिन्यांसाठी आमच्या सिस्‍टिमचा भाग बनता. या ६ महिन्यांत आम्ही तुम्हाला Digital Asset Manager म्हणून काम करण्यासाठी पोस्ट, गोष्टी आणि
+            मार्केट-रेडी प्रॉडक्ट आयडिया नियमितपणे तयार करून देऊ.
+          </p>
+
+          <p>
+            यात दर आठवड्याला ३ विक्री-योग्य डिजिटल प्रॉडक्ट आयडिया, विक्रीसाठी तयार मार्केटिंग टेम्पलेट्स आणि ₹330 किमतीचं actionable digital marketing guide मोफत मिळेल.
+            सब्सक्रिप्शनच्या अटींना आणि Gumroad च्या पॉलिसीना अधीन आहे. परतफेड / refund विषयी Gumroad च्या नियम लागू होतील.
+          </p>
+
+          <p>
+            अधिक माहिती किंवा थेट चर्चा करायची असेल तर WhatsApp/Call: <strong>+91 9372035409</strong> (२४/७ उपलब्ध).
+            ही सेवा वैयक्तिक मार्गदर्शन आणि डिजिटल स्किल बिल्डिंगसाठी आहे; परिणाम व्यक्तीनिहाय बदलू शकतात.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Price + tiers -->
+      <div class="hero-right">
+        <div class="price-card">
+          <div class="tag">LIMITED OFFER</div>
+          <div style="margin-top:6px">
+            <div class="big-price">₹87</div>
+            <div class="price-note">For 6 months access · Monthly subscription billing</div>
+          </div>
+
+          <div class="cta-row" style="margin-top:8px;">
+            <a class="btn btn-primary" href="https://prityaa379.gumroad.com/l/npjvdt" target="_blank" rel="noopener">Get Access — ₹87</a>
+            <a class="btn" href="mailto:jagtappritam73@gmail.com">Email</a>
+          </div>
+
+          <div style="margin-top:12px; text-align:center; color:var(--muted); font-size:13px;">or call / WhatsApp: <strong style="color:#fff">+91 9372035409</strong></div>
+
+          <div style="margin-top:14px; color:var(--muted); font-size:13px;">
+            <div>Need more options? Choose a tier below:</div>
+            <div style="margin-top:10px;" class="tiers">
+              <div class="tier">
+                <h4>Starter</h4>
+                <div class="price">₹87 / 1 month</div>
+                <p>Test the waters. Weekly ideas + guide.</p>
+                <a class="btn" href="https://prityaa379.gumroad.com/l/npjvdt" target="_blank">Buy ₹87</a>
+              </div>
+
+              <div class="tier">
+                <h4>Growth</h4>
+                <div class="price">₹149 / 3 months</div>
+                <p>Priority support + extra templates.</p>
+                <a class="btn" href="https://prityaa379.gumroad.com/l/npjvdt" target="_blank">Buy ₹149</a>
+              </div>
+
+              <div class="tier">
+                <h4>Pro</h4>
+                <div class="price">₹199 / 6 months</div>
+                <p>Early access + 30-min 1:1 strategy call.</p>
+                <a class="btn" href="https://prityaa379.gumroad.com/l/npjvdt" target="_blank">Buy ₹199</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- short testimonials / proof -->
+        <div class="price-card" style="padding:16px;">
+          <div style="font-weight:700; color:#fff;">Why creators pick this</div>
+          <div style="margin-top:10px; color:var(--muted)">
+            • Rapid idea-to-listing workflow<br>
+            • Minimal cost, fast ROI testing<br>
+            • Templates that copy–paste into posts
+          </div>
+
+          <div style="margin-top:12px; text-align:center;">
+            <a class="btn btn-outline" href="https://gumroad.com/PRITYAA379" target="_blank">Visit My Store</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+      <div class="muted">© <strong>Pritam Jagtap</strong> · DigitalConfVisions</div>
+      <div class="contact-quick">
+        <a href="mailto:jagtappritam73@gmail.com">Email</a>
+        <a href="tel:+919372035409">Call</a>
+        <a href="https://wa.me/919372035409" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // simple replace helper: if you have the generated file on the server, set its path here:
+    // e.g. const generatedPath = '/mnt/data/A_promotional_digital_graphic_design_advertisement.png';
+    // document.querySelector('.cover').src = generatedPath;
+
+    // small: smooth scroll to fineprint
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'center'});
+      });
+    });
+  </script>
+</body>
+</html>
